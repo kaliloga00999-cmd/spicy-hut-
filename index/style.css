@@ -1,0 +1,166 @@
+#html{
+    font-style: italic;
+}
+body,#menuheading{
+    border: 0px;
+    font-style:inherit;
+    margin: 0;
+}
+.apple{
+    background-image: url("pixels2.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position:center;
+    height: 100vh;
+    font-style: italic;
+}
+header a{
+    padding: 2em;
+    text-decoration: none;
+    color:yellow;
+}
+header{
+    display:flex;
+    padding: 30px;
+}
+
+#logo{
+    flex:3;
+    font-size:1.25em;
+}
+nav{
+    display:flex;
+    flex: 2;
+}
+nav a{
+    flex: 2;
+    font-weight: bolder;
+}
+nav a:hover{
+    color:cyan;
+}
+#train1{
+    display: flex;
+    flex-direction:column;
+    height:40vh;
+    justify-content: center;
+    padding: 2em;
+}
+.train2{
+    color:cornflowerblue;
+    font-size: 2.5em;
+    font-weight: bolder;
+}
+.train3{
+    color:cornflowerblue;
+    font-weight:bolder;
+    font-size:1.15em;
+}
+#train1,.train2,.train3,.train4{
+    margin-top:.7em;
+}
+.train4{
+    font-size: 1em;
+    color:darkmagenta;
+    font-weight: bolder;
+    font-style: normal;
+}
+.button{
+    width: 20vh;
+    margin-top: 2em;
+    border-radius: 10px;
+    padding:0.40em;
+    background-color:cadetblue;
+    border: 2px solid;   
+}
+.menu{
+    display: grid;
+    background-color:pink;
+    opacity: 80%;
+    font-size:18px;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+}
+#logo{
+    font-weight: 400px;
+    color:blue;
+    text-decoration-style:wavy;
+    font: size 400px;
+}
+#menuheading{
+    text-align: center;
+    font-size: 1.5em;
+    background-color:chocolate;
+}
+.menu th{
+    color: darkblue;
+    font-weight: bolder;
+    font-size: larger;
+}
+table{
+    width: 100%;
+    padding: 1em;
+}
+.menu tr{
+    display: flex;
+    justify-content: center;
+    margin-top: 2em;
+    font-style: italic;
+}
+#locations{
+    background-color:pink;
+    opacity: 80%;
+    flex-wrap: wrap;
+  
+}
+.lo{
+    text-align: center;
+    font-weight: bolder;
+    font-size:24px;
+    padding:5pxem;
+    background-color: chocolate;
+}
+#locations,.kattankulathur,.mmnagar,.annanagar{
+    background-color: pink;
+    display: flex;
+}
+#locations h3{
+    color: blue;
+    font-style: italic;
+    font-size: 15px;
+    margin: 0;
+    text-align: center;
+}
+#locations div{
+    flex: 1;
+    min-width:200px;
+    font-style: italic;
+}
+.copyright{
+    background-color: blanchedalmond;
+    color:brown;
+
+}
+.ptag{
+    font-size:1.3em;
+    font-weight: bolder;
+    font-style: italic;
+    color:black
+}
+.noob{
+    display: flex;
+    background-color:bisque;
+}
+.followus{
+    color:brown;
+}
+.follower1:hover{
+     transform: translate(0,-13%);
+     background-color: blueviolet;
+}.follower2:hover {
+    transform: translate(0, -13%);
+    background-color: blueviolet;
+}.follower:hover {
+    transform: translate(0, -13%);
+    background-color: blueviolet;
+}
+
